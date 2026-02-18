@@ -1,5 +1,6 @@
 # ProofWidgets
 
+
 ProofWidgets is a library of user interface components for [Lean 4](https://leanprover.github.io/). It
 supports:
 - symbolic visualizations of mathematical objects and data structures
